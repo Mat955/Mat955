@@ -3,7 +3,7 @@
 
 I am a results-driven Full Stack Developer passionate about building innovative web applications using the latest in JavaScript and AI technology. My expertise spans React, Next.js, LLMs, and Databases - enabling me to deliver both exceptional user interfaces and powerful back-end solutions.
 
-Currently, I'm developing Infographic AI Generator - a tool harnessing artificial intelligence to create insightful infographics - demonstrating my commitment to practical, next-generation applications.
+Currently, I'm developing infoAIgraphic - a tool harnessing artificial intelligence to create insightful infographics - demonstrating my commitment to practical, next-generation applications.
 
 What sets me apart?
 
@@ -29,11 +29,5 @@ What sets me apart?
 
 ## Website
 [![eMATPRO.dev](https://img.shields.io/badge/eMATPRO.dev-F47662?style=for-the-badge&logo=website)](https://ematpro.dev)
-
-## Side project: MicrotransAI && ZendaAI 
-
-MircroTransAI - [Link to an application](https://micro-trans-ai.vercel.app/)
-
-ZendaAI - [Link to an application](https://zenda-ai.vercel.app/)
 
 You can find an access to a test account inside Github project readme.
